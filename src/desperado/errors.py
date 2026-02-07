@@ -1,0 +1,2 @@
+class SpecAstError(ValueError):
+    pass
